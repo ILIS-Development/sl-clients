@@ -18,6 +18,9 @@
         <endorsed.dir>${project.build.directory}/endorsed</endorsed.dir>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <solaVersion>v1503a</solaVersion>
+        <!-- sola.jks was removed (2026-12-23): it was public, with its password below, so it is treated as known to anyone.
+             To sign the web start package, supply your own key at build time, e.g. -Dwebstart.codesigning.keystore=...
+             -Dwebstart.codesigning.alias=... -Dwebstart.codesigning.storepass=... -Dwebstart.codesigning.keypass=... -->
         <webstart.codesigning.keystore>${basedir}/sola.jks</webstart.codesigning.keystore>
         <webstart.codesigning.alias>sola</webstart.codesigning.alias>
         <webstart.codesigning.storepass>FLOSS2011</webstart.codesigning.storepass>
